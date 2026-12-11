@@ -7,14 +7,14 @@ gem 'bootsnap', '>= 1.24.4', require: false
 gem 'rails', '~> 8.1.4.1'
 gem 'puma', '~> 7.2'
 gem 'redis', '~> 5.0'
-gem 'sentry-rails', '~> 5.21.0'
+gem 'sentry-rails', '~> 5.22.0'
 gem 'sentry-ruby', '~> 5.21.0'
 gem 'jwt'
 
 group :development, :test do
   gem 'dotenv', require: 'dotenv/load'
   gem 'byebug', platforms: [:mri, :mingw, :x64_mingw]
-  gem 'rspec-rails', '~> 7.0.2'
+  gem 'rspec-rails', '~> 7.1.0'
 end
 
 group :development do
