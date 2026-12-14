@@ -14,7 +14,7 @@ gem 'jwt'
 group :development, :test do
   gem 'dotenv', require: 'dotenv/load'
   gem 'byebug', platforms: [:mri, :mingw, :x64_mingw]
-  gem 'rspec-rails', '~> 7.0.2'
+  gem 'rspec-rails', '~> 8.1.0'
 end
 
 group :development do
